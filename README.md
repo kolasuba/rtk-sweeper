@@ -15,23 +15,18 @@ The first input will always guarantee a safe tile, after that 40 tiles are rando
 ## Tech Stack
 
 - **Language:** Java
-- **Libraries:** None(?)
-- **External tools:** None(?)
+- **Libraries:** Java Swing, GridLayout, BorderLayout, ArrayList, Random, Color
+- **External tools:** Git, Github
 
 ## Setup
-Has this actually been covered yet(?)
-Step-by-step: how does someone who just cloned your repo get it
-running?
 
 ```bash
 git clone https://github.com/you/your-project
-cd your-project
+cd rtk-sweeper
 ./install.sh   # or whatever
 ```
 
 ## Usage
-Couldn't tell ya
-How to actually run the thing, with examples.
 
 ```bash
 ./backup.sh ~/Documents
