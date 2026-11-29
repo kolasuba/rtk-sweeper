@@ -25,8 +25,8 @@ The first input will always guarantee a safe tile, after that 40 tiles are rando
 git clone https://github.com/kolasuba/rtk-sweeper
 cd rtk-sweeper
 cd src
-javac Main.java
-java Main.java
+javac *.java
+java Main
 ```
 
 ## Usage
