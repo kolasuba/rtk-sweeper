@@ -22,7 +22,7 @@ The first input will always guarantee a safe tile, after that 40 tiles are rando
 ## Setup
 
 ```bash
-git clone https://github.com/you/your-project
+git clone https://github.com/kolasuba/rtk-sweeper
 cd rtk-sweeper
 cd src
 javac Main.java
@@ -35,7 +35,7 @@ Successful Bootup:
 ![System diagram](docs/example-run.png)
 
 Walkthrough link:
-
+https://youtu.be/8stLOZoH2-Q
 
 
 ## Roadmap
