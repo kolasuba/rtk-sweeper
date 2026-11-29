@@ -8,29 +8,32 @@ I’ve been playing minesweeper for a very long time and one of my biggest confl
 
 ## How It Works
 
-The first input will always guarantee a safe tile, after that 40 tiles are randomly decided as bombs. Another thread is dedicated to constantly checking the state of the board, mainly to see if the player has won. While the singular input decides what actions occur. Variance existing along if the input happened on a covered tile, or a uncovered and numbered tile.
+The first input will always guarantee a safe tile, after that 40 tiles are randomly decided as bombs. The user may then interact and play minesweeper with just M1 inputs, no flags necessary.
 
-![System diagram](docs/rtk-sweeper-flowchart.png)
+![System diagram](docs/sweeper-flowchart.png)
 
 ## Tech Stack
 
 - **Language:** Java
 - **Libraries:** Java Swing, GridLayout, BorderLayout, ArrayList, Random, Color
 - **External tools:** Git, Github
+- **Data Storage:** Runtime Memory
 
 ## Setup
 
 ```bash
 git clone https://github.com/you/your-project
 cd rtk-sweeper
-./install.sh   # or whatever
+cd src
+javac Main.java
+java Main.java
 ```
 
 ## Usage
+Successful Bootup:
 
-```bash
-./backup.sh ~/Documents
-```
+![System diagram](docs/example-run.png)
+
 
 ## Roadmap
 
