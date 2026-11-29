@@ -122,7 +122,8 @@ public class Board {
         if (tiles[row][col].getContacts() > 0) {
             return;
         } else {
-            try {
+            try {   //here I choose to check them individually, it's just what I'm familiar with
+		    //don't wanna try something new that might screw everything up
                 Tile checkTile = tiles[row - 1][col - 1];
                 updateBoard(row - 1, col - 1);
             } catch (ArrayIndexOutOfBoundsException e) {

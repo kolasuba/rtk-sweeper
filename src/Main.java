@@ -58,7 +58,7 @@ void main() {
                     bombs = 40;
                 }
             };
-            victoryCount.setText(dubs + " Dubs");    //schedule feature, maintained win count
+            //victoryCount.setText(dubs + " Dubs");    //schedule feature, maintained win count
             Board ourBoard = new Board(length);
             mines.setLayout(new GridLayout(length, length));
             ArrayList<TileButton> jbuttonRefs = new ArrayList<>();  //allows modification because of the way I made the jbuttons

@@ -34,13 +34,16 @@ Successful Bootup:
 
 ![System diagram](docs/example-run.png)
 
+Walkthrough link:
+
+
 
 ## Roadmap
 
 - [ ] Custom keybinds
+- [x] Win Counter
 - [ ] Multiple Difficulties
 - [ ] Leaderboards
-- [ ] Continuing to play off a loss
 - [ ] Tutorial
 - [ ] Custom Difficulties
 
